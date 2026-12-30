@@ -6,7 +6,8 @@ from sqlalchemy import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from src.database.models import MovieModel
-from database import get_db
+from src.database.session import get_db
+
 from src.schemas.movies import MovieListResponseSchema, MovieDetailResponseSchema
 
 router = APIRouter()
